@@ -137,7 +137,18 @@ body.title-active{overflow:hidden}body.title-active main{display:none}#titleScre
 main{padding:7px;max-width:480px;margin:0 auto 12px}main header{padding:4px 6px!important;margin-bottom:3px!important}main header small{display:none}main h1{font-size:22px!important}main .status{margin:4px 0!important;font-size:10px!important}main canvas{border-width:2px!important;max-height:unset}main .scene{padding:5px 6px!important}main .scene h2{font-size:12px!important;margin:0 0 3px!important}main .scene p{font-size:11px!important;line-height:1.35!important}main .meters{margin:5px 0!important;gap:4px!important}main .meter{padding:3px 4px!important}main .track{height:8px!important}main .gear{padding:4px!important;margin:0!important}main .section{margin:5px 0 3px!important}main .actions{gap:4px!important}main .actions button{padding:5px 6px!important;min-height:44px!important;display:block!important;overflow-wrap:anywhere}main .actions button strong{font-size:12px!important;line-height:1.2!important;letter-spacing:0!important}main .actions button span{font-size:10px!important;line-height:1.3!important;margin-top:2px!important}main .actions button:before,main .actions button:after{display:none!important}main .actions button strong:before{display:none!important}main[data-view=explore] #actions,main[data-view=fight] #actions,main[data-view=camp] #actions{grid-template-columns:1fr 1fr}main #actions .wide{grid-column:1/-1}main #enemy{padding:4px!important;margin:4px 0!important}main #enemy strong{font-size:11px!important}main[data-view=fight] .scene p{display:block!important}main[data-view=cyber] #art,main[data-view=cyber] #meters,main[data-view=cyber] .status,main[data-view=cyber] #gear,main[data-view=cyber] #recentLog{display:none!important}main #recentLog{margin-top:6px}main #recentLog summary{font-size:11px;color:var(--muted);cursor:pointer;padding:8px 0}main .fill{transition:none!important}main #integration{margin:4px 0!important}main .anatomy{display:grid;grid-template-columns:1fr 1fr;gap:4px;grid-column:1/-1}main .anatomy button{min-height:52px!important}main .bodymap{display:block;width:100%;max-height:160px;background:#151915;border:1px solid #454c46;grid-column:1/-1}main .bodymap text{font-family:Tile404,monospace;font-size:9px}main #systemDialog{max-height:88vh;overflow:auto}main footer{flex-wrap:wrap}main footer button{min-height:44px}main[data-view=camp] #gear{display:none}main #actions button:disabled{opacity:.65}main #regionLabel{font-size:9px;color:var(--muted)}
 
 #inventoryPanel .inventoryItem{display:block;position:relative;border:1px solid #454c46;padding:6px;margin:8px 0;background:#191d19}#inventoryPanel .inventoryItem .gear{border:0;margin:0;padding:5px}#inventoryPanel .inventoryItem button{display:block;width:100%;clip-path:none;touch-action:manipulation}#inventoryFeedback{color:var(--amber);font-size:12px;padding:6px 0;overflow-wrap:anywhere}
-#titleStage{width:min(100vw,480px,56.25vh);width:min(100vw,480px,56.25dvh);max-height:100vh;max-height:100dvh}#titleMenu{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}main{padding-bottom:max(28px,env(safe-area-inset-bottom))}#titleMenu textarea, #systemDialog textarea{width:100%;min-height:100px;font:16px monospace;color:var(--text);background:var(--bg);border:1px solid var(--line)}#titleMenu input[type=file]{width:100%;font-size:14px} #qaButton{margin-top:8px;width:100%}</style></head><body data-skin="terminal" class="title-active"><section id="titleScreen" aria-label="404 title screen"><div id="titleStage"><img id="titleArt" alt="" draggable="false"><img id="titleLight" alt="" aria-hidden="true" draggable="false"><span id="titleLogo">404</span><span id="titleSubtitle">ECHOES</span><button id="titleTap" type="button" aria-label="Tap to start 404"><span id="titlePrompt">[ TAP TO START ]</span><span id="titleStatus">RECEIVER ONLINE</span></button><section id="titleMenu" aria-label="Main menu" hidden></section></div></section><main><header><div><h1>404<span style="color:var(--amber)">//</span></h1><small>NO HUMAN RESPONSE</small></div><div class="tag">ALPHA 0.8.8 / PLAYTEST</div></header><div class="status"><span id="depth" title="Elevation / rooms traversed"></span><span id="signal"></span></div><canvas id="art" width="240" height="180" role="img" aria-label="Pixel illustration of an abandoned industrial sector"></canvas><section class="scene"><h2 id="sceneTitle"></h2><p id="sceneText"></p></section><div class="meters" id="meters"></div><div class="gear" id="gear"></div><div id="enemy" hidden></div><div class="section" id="actionTitle">AVAILABLE ROUTES</div><div class="actions" id="actions"></div><div class="integration" id="integration"></div><details id="recentLog"><summary>RECEIVER LOG</summary><div class="log" id="log" aria-live="polite"></div></details><footer><span id="saveIndicator">ECHOES / MANUAL SAVE</span><button class="inline secondary" id="reset">RETURN TO TITLE</button></footer><dialog id="suppliesDialog" aria-labelledby="suppliesTitle"><div class="section" id="suppliesTitle">CAMP / SUPPLIES</div><div class="gear" id="suppliesWeapon"></div><div class="gear" id="otherGear"></div><div class="resources" id="resources"></div><button id="openInventory" class="secondary">VIEW INVENTORY</button><div id="inventoryPanel" hidden></div><button id="closeSupplies" class="secondary">RETURN TO CAMP</button></dialog><dialog id="systemDialog" aria-labelledby="systemHeading"><div class="section" id="systemHeading"></div><p id="systemMessage"></p><div id="systemActions" class="actions"></div></dialog></main><script>
+#titleStage{width:min(100vw,480px,56.25vh);width:min(100vw,480px,56.25dvh);max-height:100vh;max-height:100dvh}#titleMenu{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}main{padding-bottom:max(28px,env(safe-area-inset-bottom))}#titleMenu textarea, #systemDialog textarea{width:100%;min-height:100px;font:16px monospace;color:var(--text);background:var(--bg);border:1px solid var(--line)}#titleMenu input[type=file]{width:100%;font-size:14px} #qaButton{margin-top:8px;width:100%}
+/* FIELD PROTOCOL: receiver guidance panel, drawn in the terminal skin's own materials. */
+#protocol{margin:10px 0 2px;padding:8px 10px 9px;background:#151815;border:1px solid #454c46;border-left:3px solid #a87940;position:relative}
+#protocol .protoHead{font-size:10px;letter-spacing:.12em;color:#c29a63;margin-bottom:5px}
+#protocol p{font-size:12px;line-height:1.5;color:#bbb9a3;margin:0 0 4px}
+#protocol .protoAck{margin-top:4px;min-height:32px;padding:5px 10px;font-size:10px;letter-spacing:.1em;color:#a4a693}
+#protocol .protoAck:before,#protocol .protoAck:after{display:none}
+button.protoTarget{border-color:#c29a63;box-shadow:inset 0 0 0 1px #c29a63}
+button.protoTarget:before{background:#c29a63}
+.protoMark{outline:1px solid #c29a63;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){button.protoTarget{animation:protoPulse 2.4s ease-in-out infinite}@keyframes protoPulse{50%{box-shadow:inset 0 0 0 1px #c29a63,0 0 0 1px #a8794066}}}
+</style></head><body data-skin="terminal" class="title-active"><section id="titleScreen" aria-label="404 title screen"><div id="titleStage"><img id="titleArt" alt="" draggable="false"><img id="titleLight" alt="" aria-hidden="true" draggable="false"><span id="titleLogo">404</span><span id="titleSubtitle">ECHOES</span><button id="titleTap" type="button" aria-label="Tap to start 404"><span id="titlePrompt">[ TAP TO START ]</span><span id="titleStatus">RECEIVER ONLINE</span></button><section id="titleMenu" aria-label="Main menu" hidden></section></div></section><main><header><div><h1>404<span style="color:var(--amber)">//</span></h1><small>NO HUMAN RESPONSE</small></div><div class="tag">ALPHA 0.8.8 / PLAYTEST</div></header><div class="status"><span id="depth" title="Elevation / rooms traversed"></span><span id="signal"></span></div><canvas id="art" width="240" height="180" role="img" aria-label="Pixel illustration of an abandoned industrial sector"></canvas><section class="scene"><h2 id="sceneTitle"></h2><p id="sceneText"></p></section><div class="meters" id="meters"></div><div class="gear" id="gear"></div><div id="enemy" hidden></div><div class="section" id="actionTitle">AVAILABLE ROUTES</div><div class="actions" id="actions"></div><div class="integration" id="integration"></div><details id="recentLog"><summary>RECEIVER LOG</summary><div class="log" id="log" aria-live="polite"></div></details><footer><span id="saveIndicator">ECHOES / MANUAL SAVE</span><button class="inline secondary" id="reset">RETURN TO TITLE</button></footer><dialog id="suppliesDialog" aria-labelledby="suppliesTitle"><div class="section" id="suppliesTitle">CAMP / SUPPLIES</div><div class="gear" id="suppliesWeapon"></div><div class="gear" id="otherGear"></div><div class="resources" id="resources"></div><button id="openInventory" class="secondary">VIEW INVENTORY</button><div id="inventoryPanel" hidden></div><button id="closeSupplies" class="secondary">RETURN TO CAMP</button></dialog><dialog id="systemDialog" aria-labelledby="systemHeading"><div class="section" id="systemHeading"></div><p id="systemMessage"></p><div id="systemActions" class="actions"></div></dialog></main><script>
 'use strict';
 const $=id=>document.getElementById(id), rnd=n=>Math.floor(Math.random()*n), clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const rooms=[{"name": "Maintenance alcove", "hint": "Low activity. Sheltered.", "art": "camp", "risk": 6, "shelter": true, "brief": "An abandoned maintenance recess.", "look": "A folded tarp hangs from a pipe. The service hatch is thick enough to shut out the distant grinding.", "action": "Seal service hatch", "detail": "Close the hatch and check its latch.", "event": "seal", "reward": [1, 1], "searchrisk": 0, "kind": "room"}, {"name": "Storage depot", "hint": "Low activity. Supply crates.", "art": "storage", "risk": 12, "shelter": false, "brief": "Crates rise into the shadows.", "look": "A loading manifest identifies equipment that has not been produced for centuries. Some containers have never been opened.", "action": "Open sealed crate", "detail": "Pry open the intact container. 3 SP.", "event": "crate", "reward": [2, 1], "searchrisk": 8, "kind": "room"}, {"name": "Service corridor", "hint": "Intermittent motion.", "art": "corridor", "risk": 18, "shelter": false, "brief": "Doors line a seemingly endless passage.", "look": "A row of identical doors ends at a wall of welded steel. The hum behind the wall moves slowly upward.", "action": "Check door labels", "detail": "Compare the faded room numbers.", "event": "labels", "reward": [1, 0], "searchrisk": 4, "kind": "room"}, {"name": "Unmarked access shaft", "hint": "Uncertain motion. Exposed.", "art": "shaft", "risk": 22, "shelter": false, "brief": "Bridges span an immense vertical void.", "look": "Rows of lit access doors disappear into the haze. A gantry joins the opposite wall far above the last visible platform.", "action": "Listen over railing", "detail": "Try to isolate the source of the signal.", "event": "signal", "reward": [0, 0], "searchrisk": 4, "kind": "room"}, {"name": "Machine workshop", "hint": "High activity. Industrial salvage.", "art": "factory", "risk": 32, "shelter": false, "brief": "Assembly tools cycle without operators.", "look": "Hydraulic presses descend onto empty work surfaces. One isolated bench is still powered.", "action": "Use repair bench", "detail": "Restore 15% weapon integrity. 4 SP.", "event": "repair", "reward": [2, 0], "searchrisk": 15, "kind": "workshop"}, {"name": "Archive terminal", "hint": "Weak machine signal.", "art": "terminal", "risk": 12, "shelter": false, "brief": "A legacy monitor still glows.", "look": "The terminal repeats an access request with a timestamp older than any calendar you know.", "action": "Read CRT terminal", "detail": "Download the cached transmission.", "event": "archive", "reward": [0, 0], "searchrisk": 5, "kind": "room"}, {"name": "Sealed utility room", "hint": "Very low activity. Sheltered.", "art": "camp", "risk": 3, "shelter": true, "brief": "A heavy door shields the room.", "look": "Dust is undisturbed beneath the ventilation grille. A manual locking lever still works.", "action": "Inspect locking lever", "detail": "Confirm the room can be secured.", "event": "seal", "reward": [1, 1], "searchrisk": 0, "kind": "room"}, {"name": "Flooded reservoir", "hint": "Low activity. Waterlogged.", "art": "reservoir", "risk": 10, "shelter": false, "brief": "Black water fills a colossal chamber.", "look": "Columns descend into water of unknown depth. The distant pump pulses at irregular intervals.", "action": "Inspect pump panel", "detail": "Read the ancient water-level gauge.", "event": "pump", "reward": [1, 0], "searchrisk": 5, "kind": "room"}, {"name": "Abandoned apartment", "hint": "Very low activity. Sheltered.", "art": "apartment", "risk": 4, "shelter": true, "brief": "A narrow bed stands beside a desk and a dark personal terminal.", "look": "A folded blanket rests on the bed. An undated calendar hangs beside the desk. Dust gathers in the seams of the furniture, and a faint hum travels through the wall.", "action": "Read personal terminal", "detail": "Recover a fragment of a resident's last message.", "event": "diary", "reward": [0, 1], "searchrisk": 0, "kind": "room"}, {"name": "Transit station", "hint": "Intermittent motion.", "art": "transit", "risk": 17, "shelter": false, "brief": "Empty tracks vanish into a tunnel.", "look": "The timetable is still cycling. The platform clock has stopped, but a departure tone sounds every few minutes.", "action": "Check departure board", "detail": "Inspect the obsolete transport schedule.", "event": "board", "reward": [1, 0], "searchrisk": 4, "kind": "room"}, {"name": "Cable gallery", "hint": "High electrical activity.", "art": "cables", "risk": 25, "shelter": false, "brief": "Cable bundles fill the walls.", "look": "Some cables have been spliced so often that their original purpose is impossible to determine. The newest branches move slightly.", "action": "Tap signal junction", "detail": "Capture a network echo. 4 SP.", "event": "tap", "reward": [2, 0], "searchrisk": 12, "kind": "room"}, {"name": "Ventilation chamber", "hint": "Intermittent motion. Exposed.", "art": "ventilation", "risk": 18, "shelter": false, "brief": "A colossal fan turns unevenly.", "look": "Each rotation draws air through a shaft wider than an apartment block. A recessed manual breaker is still accessible.", "action": "Isolate local fan", "detail": "Cut local power. 3 SP. Reduce search risk.", "event": "fan", "reward": [1, 0], "searchrisk": 8, "kind": "room"}, {"name": "Derelict infirmary", "hint": "Low activity. Medical supplies.", "art": "infirmary", "risk": 8, "shelter": true, "brief": "A hospital bed faces a silent monitor.", "look": "A medical cart sits beneath a curtain. A diagnostic station insists it is waiting for a patient.", "action": "Use medical station", "detail": "Restore 12 HP using remaining supplies.", "event": "med", "reward": [0, 1], "searchrisk": 3, "kind": "room"}, {"name": "Freight elevator", "hint": "High activity. Mechanical access.", "art": "elevator", "risk": 25, "shelter": false, "brief": "An enormous freight door blocks the wall.", "look": "A status lamp flashes at the call panel. The listed capacity is greater than the weight of an entire building.", "action": "Test call panel", "detail": "Check lift status. 3 SP.", "event": "lift", "reward": [2, 0], "searchrisk": 12, "kind": "room"}, {"name": "Server archive", "hint": "Weak network activity.", "art": "servers", "risk": 15, "shelter": false, "brief": "Rows of servers lead into darkness.", "look": "Cooling fans maintain a steady pitch. The green CRT reports thousands of active sessions, but no biological authentication.", "action": "Read server logs", "detail": "Download an archived message.", "event": "servers", "reward": [1, 0], "searchrisk": 6, "kind": "room"}, {"name": "Exterior catwalk", "hint": "Low activity. Exposed.", "art": "catwalk", "risk": 8, "shelter": false, "brief": "A bridge connects two immense walls.", "look": "There is no visible sky. Beyond the railing, lit windows recede until they look like pixels on a dead screen.", "action": "Scan distant windows", "detail": "Record the pattern of lights.", "event": "windows", "reward": [0, 0], "searchrisk": 0, "kind": "room"}, {"name": "Intersector skybridge", "art": "skybridge", "risk": 9, "shelter": false, "brief": "A narrow bridge spans a canyon between two blank walls.", "look": "The bridge is bolted into enormous concrete faces. A small inspection console flickers beside the entrance. Far below, another bridge vanishes into the haze.", "action": "Inspect bridge registry", "detail": "Read the faded structural identification. No cost.", "event": "bridge_registry", "reward": [0, 0], "searchrisk": 0, "kind": "room", "hint": "Exposed."}, {"name": "Inclined transit concourse", "art": "inclined", "risk": 18, "shelter": false, "brief": "Slanted structural plates tower over a network of stairs.", "look": "The stairways meet at a disused transit console. Every destination listed belongs to a sector that no longer appears on the map.", "action": "Read sector directory", "detail": "Inspect the obsolete transit directory. No cost.", "event": "sector_directory", "reward": [1, 0], "searchrisk": 5, "kind": "room", "hint": "Exposed."}, {"name": "Wirewell service passage", "art": "wirewell", "risk": 27, "shelter": false, "brief": "Cables hang in loops above a narrow maintenance walkway.", "look": "A wall-mounted diagnostic screen traces current through cables thicker than your body. Several newly spliced lines disappear into the shaft.", "action": "Inspect cable markers", "detail": "Trace the faded maintenance markings. No cost.", "event": "wirewell", "reward": [2, 0], "searchrisk": 12, "kind": "room", "hint": "Exposed."}, {"name": "Artificial lightwell", "art": "lightwell", "risk": 7, "shelter": false, "brief": "Pale light spills through an immense vertical chamber.", "look": "The light is not sunlight. Its source is hidden behind layers of structural plating. Dust passes through the beams, and nothing else moves.", "action": "Observe the light cycle", "detail": "Watch the distant illumination. No cost.", "event": "light_cycle", "reward": [0, 0], "searchrisk": 0, "kind": "room", "hint": "Exposed."}, {"name": "Vapor condenser deck", "art": "condenser", "risk": 21, "shelter": false, "brief": "Vapor rises around immense condensation towers.", "look": "Warm mist rolls over the railing. The towers discharge into a reservoir far below. A diagnostic console displays the same pressure value for every vessel.", "action": "Drain service trap", "detail": "3 SP. Recover one scrap from a dry service compartment.", "event": "condenser", "reward": [1, 0], "searchrisk": 9, "kind": "room", "hint": "Exposed."}, {"name": "Suspended habitation terraces", "art": "terraces", "risk": 5, "shelter": false, "brief": "Abandoned service landings cling to the walls of an atrium.", "look": "A frayed tarp shelters a workbench. Ladders connect the landings, and a thick access door stands behind the terminal. No one has disturbed the dust.", "action": "Secure service recess", "detail": "Close the access door to establish a sheltered room. No cost.", "event": "terrace_seal", "reward": [0, 1], "searchrisk": 2, "kind": "room", "hint": "Exposed."}, {"name": "Manufacturing hall", "hint": "Exposed. Industrial salvage.", "art": "assembly", "risk": 30, "shelter": false, "brief": "Conveyor belts carry unfinished machine chassis into the depths of an enormous assembly hall.", "look": "Incomplete torsos and empty housings wait beneath suspended manipulators. The gantry lamps remain lit. Some of the chassis have mounting points for limbs that are absent from the production diagram.", "action": "Inspect production manifest", "detail": "Read the assembly queue. No cost.", "event": "assembly_manifest", "reward": [2, 0], "searchrisk": 14, "kind": "workshop"}];
@@ -483,9 +494,217 @@ function newSetup(i){
  const hardcore=command(menu,'HARDCORE','Death permanently deletes this slot, including its last camp save.',()=>select('hardcore'),false,'danger');
  function select(value){chosen=value;for(let [b,m] of [[standard,'standard'],[hardcore,'hardcore']]){b.setAttribute('aria-pressed',String(m===value));b.classList.toggle('modeSelected',m===value);b.querySelector('strong').textContent=(m===value?'[X] ':'[ ] ')+modeLabel(m);}}
  select(chosen);
- command(menu,'BEGIN ASCENT','Mode is fixed for this run. Save manually at camp.',()=>{if(!['empty','error'].includes(readSlot(i).kind)){slots('new');return}let setup={name:cleanName(input.value),difficulty:chosen};if(chosen==='hardcore'){panel('HARDCORE / CONFIRM','Death permanently erases this Survivor and their saved checkpoint. There is no recovery.');command(menu,'ACCEPT / BEGIN ASCENT','',()=>{if(['empty','error'].includes(readSlot(i).kind))enterGame(i,null,setup);else slots('new')},false,'danger');command(menu,'CANCEL','Return to setup.',()=>newSetup(i,setup));}else enterGame(i,null,setup);});
+ let protocolOn=arguments[1]?arguments[1].protocol!==false:true;const protocolBtn=command(menu,'FIELD PROTOCOL','Receiver guidance through your first ascent. Recommended for new survivors.',()=>{protocolOn=!protocolOn;showProtocol()});function showProtocol(){protocolBtn.setAttribute('aria-pressed',String(protocolOn));protocolBtn.classList.toggle('modeSelected',protocolOn);protocolBtn.querySelector('strong').textContent=(protocolOn?'[X] ':'[ ] ')+'FIELD PROTOCOL'}showProtocol();
+ command(menu,'BEGIN ASCENT','Mode is fixed for this run. Save manually at camp.',()=>{if(!['empty','error'].includes(readSlot(i).kind)){slots('new');return}let setup={name:cleanName(input.value),difficulty:chosen,protocol:protocolOn};if(chosen==='hardcore'){panel('HARDCORE / CONFIRM','Death permanently erases this Survivor and their saved checkpoint. There is no recovery.');command(menu,'ACCEPT / BEGIN ASCENT','',()=>{if(['empty','error'].includes(readSlot(i).kind))enterGame(i,null,setup);else slots('new')},false,'danger');command(menu,'CANCEL','Return to setup.',()=>newSetup(i,setup));}else enterGame(i,null,setup);});
  command(menu,'BACK','',()=>slots('new'));
  if(arguments[1]){input.value=arguments[1].name;select(arguments[1].difficulty)}
 }
 function deleteConfirm(i){let r=readSlot(i);panel('ERASE SLOT 0'+i,'Permanently delete '+(r.kind==='saved'?cleanName(r.data.state.survivorName):'this save')+'? This cannot be undone.');command(menu,'DELETE DATA','Erase slot 0'+i,()=>{try{localStorage.removeItem(SLOT_PREFIX+i);if(localStorage.getItem(SLOT_PREFIX+i)!==null)throw new Error();blockedHardcoreSlots.delete(i);slots('delete')}catch(e){panel('DELETE FAILED','Storage is unavailable. Save data may still exist.');command(menu,'BACK','',()=>slots('delete'))}},false,'danger');command(menu,'CANCEL','Keep saved data.',()=>slots('delete'));}
-tap.addEventListener('click',home);})();</script><script>if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('Offline cache unavailable',e)));}</script></body></html>
+tap.addEventListener('click',home);})();</script><script>
+
+// FIELD PROTOCOL: first-ascent guidance delivered through the Survivor's receiver.
+// Each entry fires once, when its system first matters, and never blocks play.
+// Progress lives in s.protocol so it is saved with camp checkpoints.
+(() => {
+ const PROTOCOL_VOICES = window.PROTOCOL_VOICES || ['receiver'];
+ const intent = () => s.enemy ? enemyIntent(s.enemy) : '';
+ const levelReady = () => s.xp >= 5 + s.level - 1;
+ const exploring = () => s.mode === 'explore' && !currentSource() && s.room.kind !== 'source';
+ const seen = id => s.protocol.seen.includes(id);
+
+ // when: the moment the entry becomes relevant. done: the player has shown they know it.
+ // Entries without done are retired once read, or once their moment passes.
+ const ENTRIES = [
+  {id: 'combat', when: () => s.mode === 'fight', target: ['STRIKE', 'HEAVY STRIKE'], mark: 'enemy'},
+  {id: 'charge', after: ['combat'], when: () => s.mode === 'fight' && ['charge', 'heavy'].includes(intent()), target: ['BRACE'], mark: 'enemy'},
+  {id: 'fatigue', after: ['combat'], when: () => s.mode === 'fight' && s.sp < heavyCost(), target: ['RECOVER']},
+  {id: 'salvage', when: () => s.mode === 'loot', target: ['STORE IN INVENTORY']},
+  {id: 'lost', when: () => s.mode === 'routes' && s.signal === 0, target: ['REACQUIRE SIGNAL']},
+  {id: 'source', when: () => s.mode === 'explore' && !!currentSource(), target: () => [currentSource().action]},
+  {id: 'orient', when: () => exploring() && s.depth === 0, done: () => s.looked || s.depth > 0, target: ['LOOK AROUND']},
+  {id: 'vitals', after: ['orient'], when: () => exploring() && s.depth === 0, done: () => s.depth > 0, mark: 'meters'},
+  {id: 'interact', repeat: true, after: ['vitals'], when: () => exploring() && !s.interacted && !s.retreated, done: () => s.interacted, target: () => ['INTERACT', s.room.action]},
+  {id: 'route', after: ['interact'], when: () => exploring() && s.depth === 0, done: () => s.mode === 'routes' || s.depth > 0, target: ['CHOOSE NEXT ROUTE']},
+  {id: 'navigate', when: () => s.mode === 'routes', done: () => s.depth > 0, mark: 'signal', target: () => s.choices.map(r => rooms[r.i].name.toUpperCase())},
+  {id: 'loop', after: ['navigate'], when: () => exploring() && s.depth > 0},
+  {id: 'scavenge', repeat: true, after: ['loop'], when: () => exploring() && s.depth > 0 && !s.searched && !s.retreated, done: () => s.searched && s.depth > 0, target: ['SCAVENGE']},
+  {id: 'risk', after: ['navigate'], when: () => s.mode === 'routes' && s.depth > 0},
+  {id: 'wounded', when: () => exploring() && (s.hp <= s.maxHp * .6 || s.sp < 6), target: ['ESTABLISH CAMP']},
+  {id: 'camp', when: () => s.mode === 'camp', target: ['SAVE GAME']},
+  {id: 'campTools', after: ['camp'], when: () => s.mode === 'camp', target: ['REST & RECOVERY', 'EQUIPMENT & SUPPLIES']},
+  {id: 'adapt', when: () => levelReady() && s.mode === 'camp', done: () => s.level > 1, target: ['CHARACTER']},
+  {id: 'implant', when: () => s.augments.length > 0 && ['camp', 'cyber'].includes(s.mode) && !s.pendingInstall, done: () => s.installed.length > 0, target: () => s.mode === 'cyber' ? Object.keys(BODY).filter(b => s.augments.some(x => bodyOf(x) === b)).map(b => b.toUpperCase()).concat(['ANALYZE UNREGISTERED DEVICE']) : ['CYBERNETIC INTEGRATION']},
+  {id: 'schema', after: ['risk'], when: () => s.mode === 'routes' && s.schema >= 1 && !s.triangulated, target: ['TRIANGULATE SIGNAL']},
+  {id: 'desync', when: () => s.desync >= 35 && ['explore', 'routes', 'camp'].includes(s.mode)}
+ ];
+
+ const TEXT = {
+  receiver: {
+   label: 'FIELD PROTOCOL #',
+   ack: 'ACKNOWLEDGE',
+   orient: ['ORIENTATION', 'A transmission is reaching your receiver from somewhere inside. Follow the signals to advance the run.', 'Each location offers ROOM ACTIONS. Begin with LOOK AROUND. It costs nothing.'],
+   vitals: ['HOST VITALS', 'VITALITY is your health. At zero, your run is over.', 'STAMINA pays for effort: searching, heavy strikes, bracing. Moving to a new room restores a little. Rest restores all of it.'],
+   interact: ['LOCAL SYSTEMS', 'INTERACT lists what this location allows. Here: CHECK RECEIVER.', 'Other rooms may hold more.'],
+   route: ['DEPARTURE', 'This shelter has nothing more to give. Select CHOOSE NEXT ROUTE.'],
+   navigate: ['NAVIGATION', 'SIGNAL, top right, measures your distance to the transmission.', 'Each route shows how far it moves the signal.', 'Reach 100% to locate the source and advance your run.', 'Routes only lead onward. Choose one.'],
+   loop: ['ROOM CYCLE', 'Arrival restores 3 STAMINA.', 'Work each room the same way: LOOK AROUND, INTERACT, SCAVENGE, then choose a route.'],
+   scavenge: ['SALVAGE', 'SCAVENGE costs 2 STAMINA, once per room. It can recover SCRAP, RATIONS, weapons and implants.', 'Noise carries. In active rooms, searching may draw a machine.'],
+   risk: ['ACTIVITY', 'ACTIVITY estimates machine presence on arrival. It rises as the signal grows stronger.', 'SHELTERED rooms are safe to camp in. EXPOSED rooms are not.'],
+   combat: ['HOSTILE CONTACT', 'INTENT, above, shows what the machine will do after your move. Read it every turn.', 'STRIKE costs nothing but wears your weapon. HEAVY STRIKE costs STAMINA and hits harder.'],
+   charge: ['CHARGED ATTACK', 'PREPARING means a charged attack lands next turn.', 'When INTENT reads CHARGED ATTACK, BRACE. It absorbs most of the blow.'],
+   fatigue: ['STAMINA LOW', 'RECOVER restores 9 STAMINA, but the machine still acts.', 'RETREAT costs STAMINA, can fail, and leaves the salvage behind.'],
+   salvage: ['EQUIPMENT DECISION', 'Compare POWER with your current weapon.', 'EQUIP replaces it. STORE IN INVENTORY keeps it for camp. DISMANTLE breaks it down for 2 SCRAP.'],
+   wounded: ['VITALS DEGRADED', 'ESTABLISH CAMP to recover. Its line shows the ambush risk here.', 'SHELTERED rooms are safe. Resting EXPOSED can draw an attack.'],
+   camp: ['CAMP / RECORD', 'Progress is recorded only at camp. SAVE GAME before you move on.', () => s.difficulty === 'hardcore' ? 'HARDCORE: death erases this survivor and their record.' : 'If the host dies, you return to the last record.'],
+   campTools: ['CAMP / MAINTENANCE', 'REST & RECOVERY: one ration restores VITALITY and all STAMINA, and lowers DESYNC.', 'EQUIPMENT & SUPPLIES: repair weapon and armor with SCRAP.', 'DISMANTLE CAMP when you are ready to climb.'],
+   adapt: ['ADAPTATION', 'Enough experience to adapt. Open CHARACTER, then ADAPT / LEVEL UP.', 'Each level raises maximum VITALITY and STAMINA.'],
+   implant: ['UNREGISTERED DEVICE', 'Implants install at camp through CYBERNETIC INTEGRATION. Choose the body region that holds the device.', 'ANALYZE it first for 2 SCHEMA. A blind install is permanent and adds DESYNC.'],
+   schema: ['SCHEMA', 'Machine data recovered. TRIANGULATE SIGNAL (1 SCHEMA) reveals exact entry risk.', 'ANALYZE TRANSMISSION reveals what is calling you.'],
+   desync: ['DESYNC', 'The host is drifting out of step with its own body. What you see and hear may change.', 'REST and NEURAL RECALIBRATION bring it down.'],
+   source: ['SOURCE LOCATED', 'Investigate the source to recover its record. Then FOLLOW NEXT SIGNAL.', 'The ascent is this cycle: track, survive, recover, climb.', 'FIELD PROTOCOL COMPLETE. Entries remain in the RECEIVER ARCHIVE at camp.'],
+   lost: ['SIGNAL LOST', 'The carrier has dropped to zero. REACQUIRE SIGNAL restores it at no cost.']
+  }
+ };
+ Object.assign(TEXT, window.PROTOCOL_TEXT || {});
+
+ function state() {
+  if (!s.protocol || typeof s.protocol !== 'object') s.protocol = {on: false, voice: PROTOCOL_VOICES[0], seen: []};
+  if (!Array.isArray(s.protocol.seen)) s.protocol.seen = [];
+  if (!s.protocol.views || typeof s.protocol.views !== 'object') s.protocol.views = {};
+  if (!TEXT[s.protocol.voice]) s.protocol.voice = PROTOCOL_VOICES[0];
+  return s.protocol;
+ }
+
+ function lines(id) {
+  return TEXT[state().voice][id].map(x => typeof x === 'function' ? x() : x);
+ }
+
+ function list(v, e) {
+  return typeof v === 'function' ? v(e) : v || [];
+ }
+
+ function current() {
+  let p = state();
+  for (let e of ENTRIES)
+   if (!seen(e.id) && e.done && e.done()) p.seen.push(e.id);
+  if (p.active) {
+   let a = ENTRIES.find(e => e.id === p.active);
+   if (!a || seen(a.id) || !a.when()) {
+    // Once read, an entry retires when its moment passes. Core room lessons may return once.
+    if (a && !seen(a.id) && (!a.repeat || (p.views[a.id] || 0) >= 2)) p.seen.push(a.id);
+    p.active = null;
+   }
+  }
+  if (p.active) return ENTRIES.find(e => e.id === p.active);
+  let next = ENTRIES.find(e => !seen(e.id) && (e.after || []).every(seen) && e.when());
+  p.active = next ? next.id : null;
+  if (next) {
+   p.views[next.id] = (p.views[next.id] || 0) + 1;
+   if (p.views[next.id] === 1) p.count = (p.count || 0) + 1;
+  }
+  return next;
+ }
+
+ function clearMarks() {
+  document.querySelectorAll('.protoTarget,.protoMark').forEach(x => x.classList.remove('protoTarget', 'protoMark'));
+ }
+
+ function update() {
+  let panel = $('protocol');
+  if (!panel) {
+   panel = document.createElement('section');
+   panel.id = 'protocol';
+   panel.setAttribute('aria-live', 'polite');
+  }
+  clearMarks();
+  let p = state();
+  let e = p.on && !document.body.classList.contains('title-active') && !['dead', 'end'].includes(s.mode) ? current() : null;
+  if (!e) {
+   panel.hidden = true;
+   return;
+  }
+  $('actionTitle').before(panel);
+  panel.hidden = false;
+  panel.dataset.voice = p.voice;
+  let [head, ...body] = lines(e.id),
+   label = TEXT[p.voice].label;
+  panel.replaceChildren();
+  let h = document.createElement('div');
+  h.className = 'protoHead';
+  h.textContent = (label ? label.replace('#', String(p.count).padStart(2, '0')) + ' / ' : '') + head;
+  panel.append(h);
+  for (let t of body) {
+   let line = document.createElement('p');
+   line.textContent = t;
+   panel.append(line);
+  }
+  let ack = document.createElement('button');
+  ack.type = 'button';
+  ack.className = 'inline secondary protoAck';
+  ack.textContent = TEXT[p.voice].ack;
+  ack.addEventListener('click', () => {
+   if (!seen(e.id)) p.seen.push(e.id);
+   p.active = null;
+   update();
+  });
+  panel.append(ack);
+  mark(e);
+ }
+
+ function mark(e) {
+  let wanted = list(e.target, e).map(x => x.toUpperCase());
+  for (let b of document.querySelectorAll('#actions button, #systemActions button'))
+   if (!b.disabled && wanted.includes((b.querySelector('strong')?.textContent || '').toUpperCase())) b.classList.add('protoTarget');
+  if (e.mark) $(e.mark)?.classList.add('protoMark');
+ }
+
+ // Menus that open without a render (INTERACT) get the same highlight.
+ new MutationObserver(() => {
+  let p = state(),
+   e = p.on && p.active && ENTRIES.find(x => x.id === p.active);
+  if (e && !$('protocol')?.hidden) mark(e);
+ }).observe($('systemActions'), {childList: true});
+
+ // Re-run after every game render.
+ const baseRender = render;
+ render = function() {
+  baseRender();
+  update();
+ };
+
+ // New runs take their setting from the New Game screen; loaded saves keep theirs.
+ const baseEnter = enterGame;
+ enterGame = function(slot, saved, setup) {
+  baseEnter(slot, saved, setup);
+  if (!saved) s.protocol = {on: setup?.protocol !== false, voice: setup?.voice || PROTOCOL_VOICES[0], seen: [], views: {}, count: 0};
+  else state();
+  render();
+ };
+
+ // The archive keeps every entry the receiver has delivered, and the switch.
+ const baseArchive = archiveMenu;
+ archiveMenu = function() {
+  baseArchive();
+  let p = state(),
+   box = $('systemActions');
+  let toggle = command(box, 'FIELD PROTOCOL / ' + (p.on ? 'ACTIVE' : 'SILENCED'), (p.seen.length ? p.seen.length + ' entries recorded. ' : '') + (p.on ? 'Silence first-ascent guidance.' : 'Resume first-ascent guidance.'), () => {
+   p.on = !p.on;
+   archiveMenu();
+  });
+  let review = command(box, 'REVIEW FIELD PROTOCOL', p.seen.length ? 'Read recorded entries.' : 'No entries recorded yet.', protocolArchive, !p.seen.length);
+  let back = [...box.children].find(b => b !== review && b !== toggle && b.querySelector('strong')?.textContent === 'RETURN TO CAMP');
+  if (back) back.before(review, toggle);
+ };
+
+ function protocolArchive() {
+  let p = state();
+  let ordered = ENTRIES.filter(e => seen(e.id));
+  systemMenu('FIELD PROTOCOL', 'Entries delivered by your receiver.', ordered.map(e => {
+   let [head, ...body] = lines(e.id);
+   return [head, body.join(' '), () => systemMenu(head, body.join(' '), [['BACK', '', protocolArchive]])];
+  }).concat([['BACK', '', archiveMenu]]));
+ }
+
+ window.FIELD_PROTOCOL = {ENTRIES, TEXT, update, state};
+})();
+</script><script>if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('Offline cache unavailable',e)));}</script></body></html>
